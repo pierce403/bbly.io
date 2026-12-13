@@ -1,43 +1,10 @@
-.App {
-  text-align: center;
-  background-color: black;
-}
-
-.App-logo {
-  animation: App-logo-spin infinite 20s linear;
-  height: 40vmin;
-}
-
-.App-header {
-  /* background-color: #282c34; */
-  background-color: #080808;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-.list-group-item {
-  background-color: #111;
-  padding: 0.2rem;
-}
-
-.card-body {
-  padding: 0.2rem;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.App { min-height: 100vh; background: #080808; color: #fff; }
+.preview-nav, .preview-main { max-width: 48rem; margin: auto; padding: 1.2rem; }
+.preview-nav, .reactions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.preview-nav > label { margin: 0 0 0 auto; }
+.preview-list { padding: 0; list-style: none; display: grid; gap: 1rem; }
+.preview-list h2 { font-size: 1.25rem; overflow-wrap: anywhere; }
+.preview-dialog { border: 1px solid #607086; border-radius: .4rem; background: #141820; color: #fff; padding: 1.25rem; width: min(28rem, calc(100% - 2rem)); }
+.preview-dialog::backdrop { background: rgb(0 0 0 / 70%); }
+.preview-dialog label { display: block; }
+.preview-dialog input { width: 100%; }
